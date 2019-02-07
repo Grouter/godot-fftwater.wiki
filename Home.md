@@ -17,6 +17,16 @@ The Release package contains:
 * `Water.gd` <- example usage
 * `Water.shader` <- example shader
 
+---
+
+# Node stup 
+1) Create `MeshInstance` and set `PlaneMesh` as mesh property
+    * adjust size and subdivide as you want (default: 100x100 size, 512x512 subdivide)
+1) Create `ShaderMaterial` in material property and attach `Water.shader` to it
+1) Attach `Water.gd`
+
+---
+
 # FFT Water usage (GDScript)
 ## To create object
 ```GDScript
