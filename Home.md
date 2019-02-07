@@ -26,7 +26,7 @@ The Release package contains:
 1) Create `ShaderMaterial` in material property and attach `Water.shader` to it
 1) Attach `Water.gd`
 
-## FFT Water usage (GDScript)
+## FFT Water usage (GDScript) - explained Water.gd
 ### To create object
 ```GDScript
 onready var tessendorf = load("res://bin/tessendorf.gdns").new()
