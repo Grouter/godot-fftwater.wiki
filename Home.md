@@ -18,27 +18,26 @@ The Release package contains:
 * `Water.shader` <- example shader
 
 ---
+# Usage
 
-# Node setup 
+## Node setup 
 1) Create `MeshInstance` and set `PlaneMesh` as mesh property
     * adjust size and subdivide as you want (default: 100x100 size, 512x512 subdivide)
 1) Create `ShaderMaterial` in material property and attach `Water.shader` to it
 1) Attach `Water.gd`
 
----
-
-# FFT Water usage (GDScript)
-## To create object
+## FFT Water usage (GDScript)
+### To create object
 ```GDScript
 onready var tessendorf = load("res://bin/tessendorf.gdns").new()
 ```
 
-## To create FFT, we need to set the resolution (needs to be a power of 2)
+### To create FFT, we need to set the resolution (needs to be a power of 2)
 ```GDScript
 tessendorf.create(128)
 ```
 
-## Tessendorf contains adjustable variables
+### Tessendorf contains adjustable variables
 ```GDScript
 # General wave height
 tessendorf.amplitude = 15.0
@@ -53,18 +52,18 @@ tessendorf.smoothing = 1.0
 # Waves direction...
 tessendorf.wind_direction = Vector2(1.0, 0.0)
 ```
-## After setting all the variables, we need to precalculate
+### After setting all the variables, we need to precalculate
 ```GDScript
 tessendorf.calculate()
 ```
 
-## To update water to current time
+### To update water to current time
 In `Water.gd` is an example of how to calculate passed time
 ```GDScript
 tessendorf.update(time_that_passed)
 ```
 
-## Sending calculated displacement map
+### Sending calculated displacement map
 ```GDScript
 tessendorf.send_displacement(shader_material, "name_of_shader_variable")
 ```
