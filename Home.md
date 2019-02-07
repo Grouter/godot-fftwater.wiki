@@ -23,8 +23,9 @@ The Release package contains:
 ## Node setup 
 1) Create `MeshInstance` and set `PlaneMesh` as mesh property
     * adjust size and subdivide as you want (default: 100x100 size, 512x512 subdivide)
-1) Create `ShaderMaterial` in material property and attach `Water.shader` to it
-1) Attach `Water.gd`
+2) Create `ShaderMaterial` in material property and attach `Water.shader` to it
+3) Attach `Water.gd`
+4) Run
 
 ## FFT Water usage (GDScript) - explained Water.gd
 ### To create object
