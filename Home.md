@@ -19,7 +19,7 @@ The Release package contains:
 
 ---
 
-# Node stup 
+# Node setup 
 1) Create `MeshInstance` and set `PlaneMesh` as mesh property
     * adjust size and subdivide as you want (default: 100x100 size, 512x512 subdivide)
 1) Create `ShaderMaterial` in material property and attach `Water.shader` to it
